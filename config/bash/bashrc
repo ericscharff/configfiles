@@ -17,8 +17,8 @@ shopt -s histappend
 
 # for setting history length see HISTSIZE and HISTFILESIZE in bash(1)
 HISTFILE=$HOME/.local/share/bash/history
-HISTSIZE=10000
-HISTFILESIZE=20000
+HISTSIZE=20000
+HISTFILESIZE=40000
 HISTTIMEFORMAT="%F %T "
 
 # check the window size after each command and, if necessary,
