@@ -20,7 +20,24 @@ vim.pack.add({
 })
 
 vim.cmd.colorscheme('rose-pine')
-require('lualine').setup()
+
+if vim.env.CROS_TERM == 'yes' then
+  -- ssh-in-a-tab doesn't have nerd fonts, so use minimal fallbacks
+  require('lualine').setup({
+    options = {
+      icons_enabled = false,
+      component_separators = {
+        left = '>', right = '<'
+      },
+      section_separators = {
+        left = '>', right = '<'
+      }
+    }
+  })
+else
+  require('lualine').setup()
+end
+
 local builtin = require('telescope.builtin')
 vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope find files' })
 vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope live grep' })
