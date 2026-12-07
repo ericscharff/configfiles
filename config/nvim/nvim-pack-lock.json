@@ -9,7 +9,7 @@
       "src": "https://github.com/rose-pine/neovim"
     },
     "nvim-web-devicons": {
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
@@ -25,11 +25,11 @@
       "src": "https://github.com/nvim-telescope/telescope.nvim"
     },
     "vim-diary": {
-      "rev": "9a272fb45db13b6c21f9dc76ac1485588e6d6052",
+      "rev": "67e457e60447bb00446c59cab39fcc2afede4240",
       "src": "https://github.com/ericscharff/vim-diary"
     },
     "vim-oberon": {
-      "rev": "e93c5a7794ffcebc385b73946f9636c389e204ad",
+      "rev": "3040d59bc0cb60bfee50383a52a54b050100729b",
       "src": "https://github.com/ericscharff/vim-oberon"
     },
     "vim-tmux-navigator": {
