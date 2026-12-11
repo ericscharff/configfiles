@@ -131,4 +131,4 @@ if [ -d /home/linuxbrew ]; then
   eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)
   export PATH=$OLDPATH:/home/linuxbrew/.linuxbrew/bin:/home/linuxbrew/.linuxbrew/sbin
 fi
-export EDITOR=$(which nvim)
+export EDITOR=$(which nvim || which vim)
