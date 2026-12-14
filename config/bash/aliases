@@ -1,4 +1,4 @@
-alias e=nvim
+alias e=$(basename $(which nvim || which vim))
 alias lhs='dtach -A /tmp/session-lhs bash'
 alias rhs='dtach -A /tmp/session-rhs bash'
 alias vpy='source $HOME/Applications/python/bin/activate'
