@@ -132,3 +132,4 @@ if [ -d /home/linuxbrew ]; then
   export PATH=$OLDPATH:/home/linuxbrew/.linuxbrew/bin:/home/linuxbrew/.linuxbrew/sbin
 fi
 export EDITOR=$(which nvim || which vim)
+alias e=$(basename $(which nvim || which vim))
